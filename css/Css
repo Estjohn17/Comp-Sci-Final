@@ -1,0 +1,9 @@
+body{
+    background-color: #df9595;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    align-items: center;
+}
+
+header {
+text-align: center;
+}
